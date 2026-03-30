@@ -7,10 +7,12 @@ __pycache__/
 *.pyo
 .venv/
 venv/
+backend/.env
 
 # Node / Next
 node_modules/
 .next/
+frontend/.env.local
 
 # IDE
 .cursor/
