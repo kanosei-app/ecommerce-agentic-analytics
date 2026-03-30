@@ -1,0 +1,11 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic>=2.11.2,<3.0.0
+python-dotenv==1.0.1
+pandas==2.2.3
+httpx==0.28.1
+python-multipart==0.0.20
+pymongo==4.11.3
+slowapi==0.1.9
+PyJWT>=2.9,<3
+cryptography>=43,<45

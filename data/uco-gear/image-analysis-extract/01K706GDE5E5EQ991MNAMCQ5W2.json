@@ -1,0 +1,89 @@
+{
+  "campaign_id": "01K706GDE5E5EQ991MNAMCQ5W2",
+  "image_name": "www.klaviyo.com_campaign_01K706GDE5E5EQ991MNAMCQ5W2_web-view(iPhone 14 Pro Max).png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K706GDE5E5EQ991MNAMCQ5W2_web-view(iPhone 14 Pro Max).png",
+  "analysis": {
+    "email_visual_elements": {
+      "header": {
+        "logo": {
+          "text": "UCO",
+          "color": "orange (vibrant, brand-specific)",
+          "position": "top-center"
+        },
+        "tagline": "Unplug. Connect. Outdoors.",
+        "navigation": {
+          "items": [
+            "CAMPING",
+            "BACKYARD & PATIO",
+            "HIKING",
+            "EMERGENCY PREP"
+          ],
+          "layout": "horizontal bar with subtle divider lines",
+          "color_scheme": "dark gray text on light beige background"
+        }
+      },
+      "hero_image": {
+        "description": "Image with 'EASY CAMPFIRE STEAK TACOS' headline, sliced steak, UCO Camp Chef Knife on cutting board, green bell pepper",
+        "elements": [
+          "Sliced grilled steak (charred edges)",
+          "Green bell pepper",
+          "UCO Camp Chef Knife (blue handle)",
+          "Wooden cutting board",
+          "Natural lighting"
+        ],
+        "color_scheme": "Warm steak tones (brown/red) + green pepper + blue knife handle",
+        "composition": "Medium shot, top-heavy with headline, shallow depth of field to focus on food/knife",
+        "products": [
+          "UCO Camp Chef Knife"
+        ]
+      },
+      "text": {
+        "content": "Every recipe tastes better with the right knife\n\nEvery great meal starts with the right prep—and that’s where our new knives come in. The UCO Camp Chef Knife handles the big jobs—slicing steak, chopping peppers, dicing onions—while the Camp Paring Knife shines with fruit, snacks, and all the small-but-mighty cuts. Together, they make outdoor cooking easier, safer, and way more fun.\n\nWhy they’re your recipe MVPs:\n• Razor-sharp edges → Quick, precise cuts = less time chopping, more time eating.\n• Safe, grippy handles → Won’t slip, even with messy hands.\n• Lightweight + packable → Full-size power in camp-ready designs.\n• Includes a protective sheath → Pack safe and secure.\n• Versatile → Perfect for camp kitchens, backyard BBQs, or your home counter.\n• Holiday-perfect gifts → Snag one (or both) for the foodie friend who lives to cook.\n\nOur favorite camp meal just got an upgrade. Fire up your Flatpack Grill and try our Easy Campfire Steak Tacos—packed with flavor and ready in minutes. Tender flank steak, lime juice, garlic, and chili powder come together for the perfect campfire sizzle. Top with grilled onions, fresh cilantro, and a squeeze of lime, then dig in. See the full recipe below.\n\nHAVE QUESTIONS?\nHit reply to this email and we’ll get you the answers you need!"
+      },
+      "call_to_action_button": {
+        "text": "SHOP BRAND NEW UCO CAMP CHEF",
+        "color": "orange background with white text",
+        "position": "centered below bullet points",
+        "design": "rounded corners"
+      },
+      "product_images": [
+        {
+          "description": "Person grilling steak on Flatpack Grill",
+          "elements": [
+            "Person (patterned shirt, jeans)",
+            "Flatpack Grill",
+            "Steak on grill"
+          ],
+          "color_scheme": "Outdoor natural colors (grass, brown grill)",
+          "products": [
+            "Flatpack Grill"
+          ]
+        }
+      ],
+      "background": {
+        "main_color": "White (clean, minimalist)",
+        "accent_color": "Orange (used for logo, CTA buttons, and subtle dividers)",
+        "typography": "Dark gray for body text (consistent with navigation)"
+      },
+      "layout_structure": [
+        "Header section (logo + navigation)",
+        "Hero image section (large, immersive)",
+        "Text/bullet point section (minimalist spacing)",
+        "CTA button section (prominent centering)",
+        "Product image section (with grilling image)",
+        "Recipe section with button",
+        "HAVE QUESTIONS? section",
+        "Footer"
+      ],
+      "design_tone": "Practical, outdoorsy, and approachable—aligning with outdoor gear aesthetics"
+    }
+  },
+  "metadata": {
+    "provider": "ollama",
+    "model": "qwen3-vl",
+    "usage": {
+      "eval_tokens": 6557,
+      "prompt_tokens": 3119
+    }
+  }
+}

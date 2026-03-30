@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecommerce Agentic Analytics — Canvas</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0a0e1a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #0f1629;
+      border-bottom: 1px solid #1e2d4a;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header h1 { font-size: 18px; font-weight: 600; letter-spacing: 0.3px; }
+    header h1 span { color: #3b82f6; }
+
+    .badge {
+      background: #1e3a5f;
+      color: #60a5fa;
+      font-size: 11px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    .time-filters {
+      display: flex;
+      gap: 6px;
+      padding: 16px 32px 0;
+    }
+
+    .time-filters button {
+      background: #1e2d4a;
+      border: 1px solid #2a3f5f;
+      color: #94a3b8;
+      padding: 6px 16px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .time-filters button.active,
+    .time-filters button:hover {
+      background: #3b82f6;
+      border-color: #3b82f6;
+      color: #fff;
+    }
+
+    .canvas {
+      padding: 24px 32px;
+      display: grid;
+      gap: 20px;
+    }
+
+    /* KPI Row */
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .kpi-card {
+      background: #0f1629;
+      border: 1px solid #1e2d4a;
+      border-radius: 12px;
+      padding: 18px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+    }
+
+    .kpi-card.blue::before   { background: #3b82f6; }
+    .kpi-card.green::before  { background: #22c55e; }
+    .kpi-card.purple::before { background: #a855f7; }
+    .kpi-card.orange::before { background: #f97316; }
+    .kpi-card.pink::before   { background: #ec4899; }
+
+    .kpi-label { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+    .kpi-value { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+    .kpi-delta { font-size: 12px; }
+    .kpi-delta.up   { color: #22c55e; }
+    .kpi-delta.down { color: #ef4444; }
+    .kpi-sub { font-size: 11px; color: #475569; margin-top: 2px; }
+
+    /* Chart grid */
+    .chart-grid-2 {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+    .chart-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .chart-grid-equal {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .chart-card {
+      background: #0f1629;
+      border: 1px solid #1e2d4a;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .chart-card h3 {
+      font-size: 13px;
+      font-weight: 600;
+      color: #94a3b8;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .chart-card .chart-sub {
+      font-size: 11px;
+      color: #475569;
+      margin-bottom: 16px;
+    }
+
+    .chart-wrap {
+      position: relative;
+    }
+
+    /* Agent status bar */
+    .agent-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .agent-card {
+      background: #0f1629;
+      border: 1px solid #1e2d4a;
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .agent-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .agent-dot.active  { background: #22c55e; box-shadow: 0 0 6px #22c55e; }
+    .agent-dot.idle    { background: #f59e0b; }
+    .agent-dot.offline { background: #475569; }
+
+    .agent-info { flex: 1; }
+    .agent-name { font-size: 13px; font-weight: 500; }
+    .agent-last { font-size: 11px; color: #475569; margin-top: 2px; }
+    .agent-count {
+      font-size: 12px;
+      color: #60a5fa;
+      background: #1e3a5f;
+      padding: 2px 8px;
+      border-radius: 20px;
+    }
+
+    /* Inventory table */
+    .inventory-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .inventory-table th {
+      text-align: left;
+      color: #475569;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 8px 12px;
+      border-bottom: 1px solid #1e2d4a;
+    }
+
+    .inventory-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #111827;
+    }
+
+    .status-pill {
+      display: inline-block;
+      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 20px;
+      font-weight: 600;
+    }
+
+    .status-ok       { background: #14532d; color: #4ade80; }
+    .status-low      { background: #451a03; color: #fb923c; }
+    .status-critical { background: #450a0a; color: #f87171; }
+    .status-oos      { background: #1e1b4b; color: #a5b4fc; }
+
+    .progress-bar {
+      height: 4px;
+      background: #1e2d4a;
+      border-radius: 2px;
+      margin-top: 4px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      border-radius: 2px;
+    }
+
+    section-title {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #3b82f6;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Ecommerce <span>Agentic</span> Analytics</h1>
+  <div style="display:flex;gap:10px;align-items:center">
+    <span class="badge">● LIVE</span>
+    <span style="font-size:12px;color:#475569">Last updated: just now</span>
+  </div>
+</header>
+
+<div class="time-filters">
+  <button class="active">Today</button>
+  <button>7D</button>
+  <button>30D</button>
+  <button>90D</button>
+  <button>YTD</button>
+</div>
+
+<div class="canvas">
+
+  <!-- AGENT STATUS -->
+  <div>
+    <section-title>Agent Status</section-title>
+    <div class="agent-row">
+      <div class="agent-card">
+        <div class="agent-dot active"></div>
+        <div class="agent-info">
+          <div class="agent-name">Sales Analyst</div>
+          <div class="agent-last">Last run: 4 min ago</div>
+        </div>
+        <span class="agent-count">47 runs</span>
+      </div>
+      <div class="agent-card">
+        <div class="agent-dot active"></div>
+        <div class="agent-info">
+          <div class="agent-name">Inventory Monitor</div>
+          <div class="agent-last">Last run: 12 min ago</div>
+        </div>
+        <span class="agent-count">89 runs</span>
+      </div>
+      <div class="agent-card">
+        <div class="agent-dot idle"></div>
+        <div class="agent-info">
+          <div class="agent-name">Customer Insights</div>
+          <div class="agent-last">Last run: 6 hrs ago</div>
+        </div>
+        <span class="agent-count">4 runs</span>
+      </div>
+      <div class="agent-card">
+        <div class="agent-dot idle"></div>
+        <div class="agent-info">
+          <div class="agent-name">Marketing Perf.</div>
+          <div class="agent-last">Last run: 3 days ago</div>
+        </div>
+        <span class="agent-count">1 run</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- KPI ROW -->
+  <div>
+    <section-title>Key Metrics</section-title>
+    <div class="kpi-row">
+      <div class="kpi-card blue">
+        <div class="kpi-label">Total Revenue</div>
+        <div class="kpi-value">$84,320</div>
+        <div class="kpi-delta up">▲ 12.4% vs yesterday</div>
+        <div class="kpi-sub">$71,320 yesterday</div>
+      </div>
+      <div class="kpi-card green">
+        <div class="kpi-label">Orders</div>
+        <div class="kpi-value">1,247</div>
+        <div class="kpi-delta up">▲ 8.1% vs yesterday</div>
+        <div class="kpi-sub">AOV: $67.62</div>
+      </div>
+      <div class="kpi-card purple">
+        <div class="kpi-label">Conversion Rate</div>
+        <div class="kpi-value">3.84%</div>
+        <div class="kpi-delta down">▼ 0.3% vs yesterday</div>
+        <div class="kpi-sub">32,470 sessions</div>
+      </div>
+      <div class="kpi-card orange">
+        <div class="kpi-label">New Customers</div>
+        <div class="kpi-value">389</div>
+        <div class="kpi-delta up">▲ 5.7% vs yesterday</div>
+        <div class="kpi-sub">CAC: $18.40</div>
+      </div>
+      <div class="kpi-card pink">
+        <div class="kpi-label">Avg ROAS</div>
+        <div class="kpi-value">4.2×</div>
+        <div class="kpi-delta up">▲ 0.4× vs last week</div>
+        <div class="kpi-sub">$22,100 ad spend</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REVENUE + CHANNEL PIE -->
+  <div>
+    <section-title>Sales Trends</section-title>
+    <div class="chart-grid-2">
+      <div class="chart-card">
+        <h3>Revenue & Orders Over Time</h3>
+        <div class="chart-sub">Daily GMV vs order volume — 30 day view</div>
+        <div class="chart-wrap" style="height:220px">
+          <canvas id="revenueChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>Revenue by Channel</h3>
+        <div class="chart-sub">Organic, paid, email, direct</div>
+        <div class="chart-wrap" style="height:220px">
+          <canvas id="channelPie"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONVERSION FUNNEL + AOV TREND + COHORT -->
+  <div>
+    <section-title>Conversion & Customer</section-title>
+    <div class="chart-grid-3">
+      <div class="chart-card">
+        <h3>Conversion Funnel</h3>
+        <div class="chart-sub">Sessions → PDP → Cart → Checkout → Order</div>
+        <div class="chart-wrap" style="height:200px">
+          <canvas id="funnelChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>AOV Trend</h3>
+        <div class="chart-sub">Average order value — 30 days</div>
+        <div class="chart-wrap" style="height:200px">
+          <canvas id="aovChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>Customer Cohort Retention</h3>
+        <div class="chart-sub">% retained at D7 / D30 / D90</div>
+        <div class="chart-wrap" style="height:200px">
+          <canvas id="cohortChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARKETING PERFORMANCE -->
+  <div>
+    <section-title>Marketing Performance</section-title>
+    <div class="chart-grid-equal">
+      <div class="chart-card">
+        <h3>ROAS by Channel</h3>
+        <div class="chart-sub">Return on ad spend — current period</div>
+        <div class="chart-wrap" style="height:200px">
+          <canvas id="roasChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>Spend vs Revenue — Paid Channels</h3>
+        <div class="chart-sub">Weekly comparison</div>
+        <div class="chart-wrap" style="height:200px">
+          <canvas id="spendRevenueChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INVENTORY TABLE -->
+  <div>
+    <section-title>Inventory Monitor</section-title>
+    <div class="chart-card">
+      <h3>Stock Levels — Top SKUs</h3>
+      <div class="chart-sub">Reorder alerts surfaced by Inventory Monitor Agent</div>
+      <table class="inventory-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>SKU</th>
+            <th>Stock</th>
+            <th>Reorder Point</th>
+            <th>Days of Stock</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="inventoryBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- LTV + CHURN RISK -->
+  <div>
+    <section-title>Customer Intelligence</section-title>
+    <div class="chart-grid-equal">
+      <div class="chart-card">
+        <h3>Customer LTV by Segment</h3>
+        <div class="chart-sub">VIP / Active / At Risk / Churned</div>
+        <div class="chart-wrap" style="height:200px">
+          <canvas id="ltvChart"></canvas>
+        </div>
+      </div>
+      <div class="chart-card">
+        <h3>Churn Risk Distribution</h3>
+        <div class="chart-sub">Model-scored customer base</div>
+        <div class="chart-wrap" style="height:200px">
+          <canvas id="churnChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// ─── Helpers ──────────────────────────────────────────────────────────────────
+const CHART_DEFAULTS = {
+  color: '#e2e8f0',
+  plugins: { legend: { labels: { color: '#94a3b8', font: { size: 11 } } } },
+  scales: {
+    x: { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' } },
+    y: { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' } }
+  }
+};
+
+function days(n) {
+  return Array.from({ length: n }, (_, i) => {
+    const d = new Date(); d.setDate(d.getDate() - (n - 1 - i));
+    return d.toLocaleDateString('en', { month: 'short', day: 'numeric' });
+  });
+}
+
+function rand(min, max, n = 30) {
+  return Array.from({ length: n }, () => Math.floor(Math.random() * (max - min + 1)) + min);
+}
+
+// ─── Revenue + Orders ─────────────────────────────────────────────────────────
+new Chart(document.getElementById('revenueChart'), {
+  type: 'bar',
+  data: {
+    labels: days(30),
+    datasets: [
+      {
+        type: 'line',
+        label: 'Revenue ($)',
+        data: rand(50000, 95000),
+        borderColor: '#3b82f6',
+        backgroundColor: 'rgba(59,130,246,0.08)',
+        tension: 0.4, pointRadius: 2, fill: true, yAxisID: 'y'
+      },
+      {
+        label: 'Orders',
+        data: rand(700, 1400),
+        backgroundColor: 'rgba(34,197,94,0.25)',
+        borderColor: '#22c55e',
+        borderWidth: 1, yAxisID: 'y1'
+      }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#94a3b8', font: { size: 11 } } } },
+    scales: {
+      x: { ticks: { color: '#475569', font: { size: 9 }, maxTicksLimit: 10 }, grid: { color: '#1e2d4a' } },
+      y:  { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' }, position: 'left' },
+      y1: { ticks: { color: '#475569', font: { size: 10 } }, grid: { display: false }, position: 'right' }
+    }
+  }
+});
+
+// ─── Channel Pie ──────────────────────────────────────────────────────────────
+new Chart(document.getElementById('channelPie'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Organic Search', 'Paid Ads', 'Email', 'Direct', 'Social', 'Affiliate'],
+    datasets: [{
+      data: [31, 27, 18, 12, 8, 4],
+      backgroundColor: ['#3b82f6','#a855f7','#22c55e','#f97316','#ec4899','#06b6d4'],
+      borderColor: '#0a0e1a', borderWidth: 2
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { position: 'right', labels: { color: '#94a3b8', font: { size: 11 }, padding: 10 } } }
+  }
+});
+
+// ─── Funnel ───────────────────────────────────────────────────────────────────
+new Chart(document.getElementById('funnelChart'), {
+  type: 'bar',
+  data: {
+    labels: ['Sessions', 'PDP Views', 'Add to Cart', 'Checkout', 'Orders'],
+    datasets: [{
+      label: 'Users',
+      data: [32470, 18900, 6200, 2100, 1247],
+      backgroundColor: ['#3b82f6','#6366f1','#a855f7','#ec4899','#22c55e'],
+      borderRadius: 6
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false, indexAxis: 'y',
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' } },
+      y: { ticks: { color: '#94a3b8', font: { size: 11 } }, grid: { display: false } }
+    }
+  }
+});
+
+// ─── AOV ──────────────────────────────────────────────────────────────────────
+new Chart(document.getElementById('aovChart'), {
+  type: 'line',
+  data: {
+    labels: days(30),
+    datasets: [{
+      label: 'AOV ($)',
+      data: rand(55, 82),
+      borderColor: '#f97316',
+      backgroundColor: 'rgba(249,115,22,0.08)',
+      tension: 0.4, pointRadius: 2, fill: true
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { ticks: { color: '#475569', font: { size: 9 }, maxTicksLimit: 8 }, grid: { color: '#1e2d4a' } },
+      y: { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' } }
+    }
+  }
+});
+
+// ─── Cohort Retention ─────────────────────────────────────────────────────────
+new Chart(document.getElementById('cohortChart'), {
+  type: 'bar',
+  data: {
+    labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+    datasets: [
+      { label: 'D7',  data: [68,71,65,74,70,72], backgroundColor: '#3b82f6', borderRadius: 4 },
+      { label: 'D30', data: [42,45,39,48,44,47], backgroundColor: '#6366f1', borderRadius: 4 },
+      { label: 'D90', data: [28,31,25,34,29,32], backgroundColor: '#a855f7', borderRadius: 4 }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#94a3b8', font: { size: 11 } } } },
+    scales: {
+      x: { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' } },
+      y: { ticks: { color: '#475569', font: { size: 10 }, callback: v => v + '%' }, grid: { color: '#1e2d4a' } }
+    }
+  }
+});
+
+// ─── ROAS by Channel ──────────────────────────────────────────────────────────
+new Chart(document.getElementById('roasChart'), {
+  type: 'bar',
+  data: {
+    labels: ['Google Ads', 'Meta', 'TikTok', 'Pinterest', 'YouTube', 'Email'],
+    datasets: [{
+      label: 'ROAS',
+      data: [4.8, 3.6, 2.9, 3.2, 3.8, 8.4],
+      backgroundColor: (ctx) => ctx.raw >= 4 ? '#22c55e' : ctx.raw >= 3 ? '#f59e0b' : '#ef4444',
+      borderRadius: 6
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' } },
+      y: { ticks: { color: '#475569', font: { size: 10 }, callback: v => v + '×' }, grid: { color: '#1e2d4a' } }
+    }
+  }
+});
+
+// ─── Spend vs Revenue ─────────────────────────────────────────────────────────
+const weeks = ['Wk 1', 'Wk 2', 'Wk 3', 'Wk 4', 'Wk 5', 'Wk 6'];
+new Chart(document.getElementById('spendRevenueChart'), {
+  type: 'bar',
+  data: {
+    labels: weeks,
+    datasets: [
+      { label: 'Ad Spend',  data: [4200,4800,5100,4600,5400,6200], backgroundColor: 'rgba(239,68,68,0.6)', borderRadius: 4 },
+      { label: 'Revenue',   data: [16800,20160,21420,19320,22680,26040], backgroundColor: 'rgba(34,197,94,0.5)', borderRadius: 4 }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#94a3b8', font: { size: 11 } } } },
+    scales: {
+      x: { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' } },
+      y: { ticks: { color: '#475569', font: { size: 10 }, callback: v => '$' + (v/1000).toFixed(0) + 'k' }, grid: { color: '#1e2d4a' } }
+    }
+  }
+});
+
+// ─── LTV by Segment ───────────────────────────────────────────────────────────
+new Chart(document.getElementById('ltvChart'), {
+  type: 'bar',
+  data: {
+    labels: ['VIP', 'Loyal', 'Active', 'Dormant', 'At Risk', 'Churned'],
+    datasets: [{
+      label: 'Avg LTV ($)',
+      data: [840, 520, 310, 180, 120, 65],
+      backgroundColor: ['#3b82f6','#6366f1','#22c55e','#f59e0b','#f97316','#ef4444'],
+      borderRadius: 6
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { ticks: { color: '#475569', font: { size: 10 } }, grid: { color: '#1e2d4a' } },
+      y: { ticks: { color: '#475569', font: { size: 10 }, callback: v => '$' + v }, grid: { color: '#1e2d4a' } }
+    }
+  }
+});
+
+// ─── Churn Risk ───────────────────────────────────────────────────────────────
+new Chart(document.getElementById('churnChart'), {
+  type: 'doughnut',
+  data: {
+    labels: ['Low Risk', 'Medium Risk', 'High Risk', 'Churned'],
+    datasets: [{
+      data: [54, 26, 14, 6],
+      backgroundColor: ['#22c55e','#f59e0b','#f97316','#ef4444'],
+      borderColor: '#0a0e1a', borderWidth: 2
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { position: 'right', labels: { color: '#94a3b8', font: { size: 11 }, padding: 10 } } }
+  }
+});
+
+// ─── Inventory Table ──────────────────────────────────────────────────────────
+const inventory = [
+  { name: 'Wireless Earbuds Pro',  sku: 'SKU-001', stock: 42,  reorder: 100, days: 8  },
+  { name: 'Phone Case — Clear',    sku: 'SKU-002', stock: 318, reorder: 150, days: 62 },
+  { name: 'USB-C Hub 7-Port',      sku: 'SKU-003', stock: 11,  reorder: 80,  days: 3  },
+  { name: 'Laptop Stand Aluminum', sku: 'SKU-004', stock: 0,   reorder: 60,  days: 0  },
+  { name: 'MagSafe Wallet',        sku: 'SKU-005', stock: 76,  reorder: 100, days: 19 },
+  { name: 'Smart Watch Band',      sku: 'SKU-006', stock: 204, reorder: 80,  days: 51 },
+  { name: 'Portable Charger 20k',  sku: 'SKU-007', stock: 28,  reorder: 90,  days: 7  },
+];
+
+function statusInfo(stock, reorder) {
+  if (stock === 0) return { label: 'Out of Stock', cls: 'status-oos' };
+  if (stock <= reorder * 0.3) return { label: 'Critical', cls: 'status-critical' };
+  if (stock <= reorder) return { label: 'Low', cls: 'status-low' };
+  return { label: 'OK', cls: 'status-ok' };
+}
+
+const tbody = document.getElementById('inventoryBody');
+inventory.forEach(item => {
+  const { label, cls } = statusInfo(item.stock, item.reorder);
+  const pct = Math.min(100, Math.round((item.stock / (item.reorder * 2)) * 100));
+  const color = cls === 'status-ok' ? '#22c55e' : cls === 'status-low' ? '#f97316' : cls === 'status-critical' ? '#ef4444' : '#a5b4fc';
+  tbody.innerHTML += `
+    <tr>
+      <td>${item.name}</td>
+      <td style="color:#475569">${item.sku}</td>
+      <td>
+        ${item.stock}
+        <div class="progress-bar"><div class="progress-fill" style="width:${pct}%;background:${color}"></div></div>
+      </td>
+      <td style="color:#475569">${item.reorder}</td>
+      <td style="color:${item.days <= 7 ? '#ef4444' : '#94a3b8'}">${item.days}d</td>
+      <td><span class="status-pill ${cls}">${label}</span></td>
+    </tr>`;
+});
+
+// ─── Time filter buttons ───────────────────────────────────────────────────────
+document.querySelectorAll('.time-filters button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.time-filters button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>

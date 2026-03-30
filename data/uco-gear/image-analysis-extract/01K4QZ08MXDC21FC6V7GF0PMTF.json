@@ -1,0 +1,53 @@
+{
+  "campaign_id": "01K4QZ08MXDC21FC6V7GF0PMTF",
+  "image_name": "www.klaviyo.com_campaign_01K4QZ08MXDC21FC6V7GF0PMTF_web-view.png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K4QZ08MXDC21FC6V7GF0PMTF_web-view.png",
+  "analysis": {
+    "email_visual_elements": {
+      "header": {
+        "logo": {
+          "text": "UCO",
+          "color": "orange (vibrant, brand-specific)",
+          "position": "top-center",
+          "tagline": "Unplug. Connect. Outdoors."
+        },
+        "navigation": {
+          "items": [
+            "CAMPING",
+            "BACKYARD & PATIO",
+            "HIKING",
+            "EMERGENCY PREP"
+          ],
+          "layout": "horizontal bar with subtle divider lines",
+          "color_scheme": "dark gray text on light beige background"
+        }
+      },
+      "hero_image": {
+        "description": "Primary action shot of hands using UCO Camp Chef knife to cut into orange bowl with blue container and small jar",
+        "elements": [
+          "Hands of person (wearing patterned shirt + jeans)",
+          "Orange bowl",
+          "UCO Camp Chef knife (blue handle)",
+          "Blue container (lid with compartments)",
+          "Small jar (container)"
+        ],
+        "color_scheme": "Warm orange/bowl colors + blue container against neutral table surface",
+        "composition": "Close-up on hands and knife action, shallow depth of field",
+        "products": [
+          "UCO Camp Chef knife"
+        ]
+      },
+      "text": {
+        "content": "We never really set out to make a chef knife. For years, people have been tossing their 'just okay' kitchen knives into their camp kits, and we thought—that works fine, right?Turns out, not really. You wrote to us, over and over, saying the same thing:'My kitchen knife feels flimsyWait, no—this is getting too long. Let's recheck the product_images.The user's image has two product images: one with knife on board (steak, garlic, bell pepper), another with partial action.But the sample JSON has three product_images. Let's assume three entries with appropriate descriptions.Now, let's finalize the JSON.}"
+      },
+      "metadata": {
+        "provider": "ollama",
+        "model": "qwen3-vl",
+        "usage": {
+          "eval_tokens": 5149,
+          "prompt_tokens": 3119
+        }
+      }
+    }
+  }
+}

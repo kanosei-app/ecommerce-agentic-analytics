@@ -1,0 +1,86 @@
+{
+  "campaign_id": "01K846N0G394EPPDFZQWR3BCYV",
+  "image_name": "www.klaviyo.com_campaign_01K846N0G394EPPDFZQWR3BCYV_web-view(iPhone 14 Pro Max).png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K846N0G394EPPDFZQWR3BCYV_web-view(iPhone 14 Pro Max).png",
+  "analysis": {
+    "email_structure": {
+      "header_section": {
+        "logo": {
+          "text": "UCO",
+          "color": "orange (vibrant, brand-specific)",
+          "position": "top-center"
+        },
+        "tagline": "Unplug. Connect. Outdoors.",
+        "navigation": {
+          "items": [
+            "CAMPING",
+            "BACKYARD & PATIO",
+            "HIKING",
+            "EMERGENCY PREP"
+          ],
+          "layout": "horizontal bar with thin line below",
+          "color_scheme": "dark gray text on white background"
+        }
+      },
+      "hero_image_section": {
+        "description": "Person wearing red puffer jacket holding blue utensils (fork and spoon) with snowflake and dot overlays, overlaid with text 'UCO 2025 HOLIDAY GIFT GUIDE'",
+        "elements": [
+          "Person in red puffer jacket",
+          "Blue fork and spoon",
+          "White snowflake graphics",
+          "White circular dots as decorative elements",
+          "Text: 'UCO 2025 HOLIDAY GIFT GUIDE'"
+        ],
+        "color_scheme": "Red (jacket) + blue (utensils) + white (snowflakes) on blue background (structure)",
+        "composition": "Medium shot of person's torso and hands holding utensils, with decorative snowflakes and dots overlaid",
+        "products": []
+      },
+      "text_section": {
+        "content": "This season, we’ve created a fresh lineup of gift collections designed for every kind of adventurer. From thoughtful stocking stuffers to our team’s must-have picks, you’ll find something for campers, homebodies, RV travelers, and everyone in between.\nEvery piece of gear is tested right here in the Pacific Northwest by our Seattle-based team — people who live for campfires, road trips, and slowing down to enjoy the simple moments outdoors.\nBecause the best gifts don’t just get opened — they get used, shared, and remembered."
+      },
+      "cta_button_section": {
+        "text": "CHECK OUT THE GIFTS",
+        "color": "Orange background with white text",
+        "position": "Centered below descriptive paragraph",
+        "design": "Rounded corners, bold typography, high contrast"
+      },
+      "product_images_section": {
+        "description": "Close-up of food preparation with blue container and black pan, featuring snowflake graphics and 'CHECK OUT THE GIFTS' button",
+        "elements": [
+          "Blue container (likely UCO product)",
+          "Black pan (likely UCO product)",
+          "White snowflake graphics",
+          "White circular dots as decorative elements",
+          "Text: 'CHECK OUT THE GIFTS'"
+        ],
+        "color_scheme": "Blue container + black pan + white (snowflakes) on neutral background",
+        "composition": "Close-up of hands preparing food with decorative snowflakes overlaid",
+        "products": []
+      },
+      "footer_section": {
+        "elements": [
+          "Social media icons (not specified)",
+          "Contact information (not specified)",
+          "Copyright notice (not specified)"
+        ],
+        "style": "Minimalist white background with subtle UCO branding"
+      },
+      "layout_structure": [
+        "Header section (logo + navigation)",
+        "Hero image section (large, immersive)",
+        "Text section (descriptive paragraph)",
+        "CTA button section (first button)",
+        "Product image section (single image with secondary button)"
+      ],
+      "design_tone": "Festive holiday-themed, practical for outdoor enthusiasts, with warm winter aesthetics"
+    }
+  },
+  "metadata": {
+    "provider": "ollama",
+    "model": "qwen3-vl",
+    "usage": {
+      "eval_tokens": 6240,
+      "prompt_tokens": 3119
+    }
+  }
+}

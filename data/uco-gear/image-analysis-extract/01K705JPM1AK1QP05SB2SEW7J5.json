@@ -1,0 +1,71 @@
+{
+  "campaign_id": "01K705JPM1AK1QP05SB2SEW7J5",
+  "image_name": "www.klaviyo.com_campaign_01K705JPM1AK1QP05SB2SEW7J5_web-view(iPhone 14 Pro Max).png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K705JPM1AK1QP05SB2SEW7J5_web-view(iPhone 14 Pro Max).png",
+  "analysis": {
+      "email_visual_elements": {
+        "header": {
+          "logo": {
+            "text": "UCO",
+            "color": "orange (vibrant, brand-specific)",
+            "position": "top-center",
+            "tagline": "Unplug. Connect. Outdoors."
+          },
+          "navigation": {
+            "items": [
+              "CAMPING",
+              "BACKYARD & PATIO",
+              "HIKING",
+              "EMERGENCY PREP"
+            ],
+            "layout": "horizontal bar with subtle divider lines",
+            "color_scheme": "dark gray text on light beige background"
+          }
+        },
+        "hero_image": {
+          "description": "Primary image of UCO Camp Chef knife on wooden cutting board with sliced steak, garlic bulb, and green bell pepper",
+          "elements": [
+            "UCO knife (blue handle)",
+            "Sliced steak",
+            "Garlic bulb",
+            "Green bell pepper",
+            "Wooden cutting board"
+          ],
+          "color_scheme": "Warm tones with steak red, wood brown, and green pepper",
+          "composition": "Close-up shot focusing on knife and food items",
+          "products": [
+            "UCO Camp Chef Knife"
+          ]
+        },
+        "text": {
+          "content": "Everything You're Wondering, AnsweredWe get it—choosing the right camp knife isn't just about looks. You've got questions, and we've got answers:• Is it dishwasher safe? Hand-wash is best. The Camp Chef Knife wipes clean in seconds at camp, and hand-washing keeps the blade razor-sharp for years.• How long is the blade? A full 6 inches of stainless steel—big enough for hearty cuts, compact enough to travel.• Does it include a sheath? Yes! Every Camp Chef Knife comes with a custom-fit protective sheath so you can toss it in your pack without worry.• Can I use this in my kitchen? Absolutely. While it's built for the outdoors, it's sharp, durable, and versatile enough to replace your everyday kitchen knife.• Is it only for camping? → Not at all. It's built for camp, but it's great for backyard BBQs, road trips, and even everyday kitchen use.• What makes it better than a $10 plastic-handled knife? → Real stainless steel, safe grip, balanced weight, sheath included, and long-lasting durability—at the same price point as 'cheap' knives that don't hold up.• Is it a great gift? 100%. With sleek looks, real performance, and a price under $30, it's a holiday-ready gift for any outdoor cook (or yourself).• Does it include a hole to hang from my backpack? Yep! The sheath includes a lanyard hole, making it easy to clip or hang from your pack so it's always within reach."
+        },
+        "call_to_action_button": {
+          "text": "SHOP CAMP CHEF KNIFE",
+          "color": "Orange background with white text",
+          "position": "Centered below bullet point section",
+          "design": "Rounded corners, bold typography, high contrast for readability"
+        },
+        "product_images": [
+          {
+            "description": "Close-up of hand holding UCO Camp Chef knife over orange bowl with blue containers",
+            "elements": [
+              "Hand holding knife (blue handle)",
+              "Orange bowl",
+              "Blue containers (e.g., UCO Egg Holder)"
+            ],
+            "color_scheme": "Warm orange and blue container colors against neutral surface",
+            "composition": "Focus on knife interaction with food and containers",
+            "products": [
+              "UCO Camp Chef Knife",
+              "UCO Egg Holder"
+            ]
+          }],
+          "metadata": {
+            "provider": "ollama",
+            "model": "qwen3-vl",
+            "usage": {}
+          }
+        }
+      }
+    }

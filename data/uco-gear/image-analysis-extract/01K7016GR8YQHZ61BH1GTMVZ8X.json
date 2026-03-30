@@ -1,0 +1,116 @@
+{
+  "campaign_id": "01K7016GR8YQHZ61BH1GTMVZ8X",
+  "image_name": "www.klaviyo.com_campaign_01K7016GR8YQHZ61BH1GTMVZ8X_web-view.png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K7016GR8YQHZ61BH1GTMVZ8X_web-view.png",
+  "analysis": {
+    "email_visual_elements": {
+      "header": {
+        "logo": {
+          "text": "UCO",
+          "color": "orange (vibrant, brand-specific)",
+          "position": "top-center",
+          "tagline": "Unplug. Connect. Outdoors."
+        },
+        "navigation": {
+          "items": [
+            "CAMPING",
+            "BACKYARD & PATIO",
+            "HIKING",
+            "EMERGENCY PREP"
+          ],
+          "layout": "horizontal bar with subtle divider lines",
+          "color_scheme": "dark gray text on light beige background"
+        }
+      },
+      "hero_image": {
+        "description": "Primary action shot of a person chopping vegetables outdoors",
+        "elements": [
+          "Hands of person (wearing patterned shirt + jeans)",
+          "Green cutting board",
+          "Red onion slices",
+          "Tomato (whole)",
+          "Lettuce (bunch)",
+          "Outdoor setting (grass, chair, natural light)"
+        ],
+        "color_scheme": "Natural outdoor palette (earthy tones + vibrant produce colors)",
+        "composition": "Medium shot focused on hands/food, shallow depth of field",
+        "products": [
+          "UCO Camp Chef & Paring Knives"
+        ]
+      },
+      "text": {
+        "content": "The wait is over. The UCO Camp Chef & Paring Knives are now available to purchase —finally, a knife built for real meals under the stars.\nWhy it belongs in your kit:\n  • Razor-Sharp Edge: Effortlessly slices through steak, veggies, fruit, and more—trip after trip.\n  • Premium Stainless Steel: Built for serious use with excellent edge retention and outdoor durability.\n  • Comfortable, Non-Slip Grip: Balanced, grippy handle stays secure—even when wet or greasy.\n  • Safe & Travel-Ready: Sturdy sheath protects the blade (and your fingers). Dishwasher safe, too.\n  • Packable Performance: Big-knife feel in a camp-ready size. Lightweight, compact, and easy to clean.\n  • Not Just for Camp: Makes quick work of meal prep at home, at camp, or on the trail.\n  • Perfect Gift Under $30: Affordable enough to give. Premium enough to impress.\nThis isn't just another camp knife—it's the one you'll actually love to use.\nYour outdoor meals just got a serious upgrade."
+      },
+      "call_to_action_button": {
+        "text": "GRAB YOUR NEW CHEF KNIFE",
+        "color": "Orange background with white text",
+        "position": "Centered below bullet point section",
+        "design": "Rounded corners, bold typography, high contrast for readability"
+      },
+      "product_images": [
+        {
+          "description": "Close-up of knife in use",
+          "elements": [
+            "Hands using knife to cut into orange bowl",
+            "Blue container (side view)",
+            "Condiment bottles (e.g., oil, salt)"
+          ],
+          "color_scheme": "Warm orange/bottle colors against neutral table surface",
+          "composition": "Focus on knife blade interaction with food",
+          "products": [
+            "UCO Camp Chef knife",
+            "UCO Egg Holder"
+          ]
+        },
+        {
+          "description": "Knife with prepared meal",
+          "elements": [
+            "UCO knife (blue handle)",
+            "Sliced steak (wooden board)",
+            "Garlic bulb",
+            "Green bell pepper"
+          ],
+          "color_scheme": "Rich wood tones + red/orange meat contrast",
+          "composition": "Flat lay style showing knife as central element",
+          "products": [
+            "UCO Camp Chef knife"
+          ]
+        },
+        {
+          "description": "Partial action shot",
+          "elements": [
+            "Hand holding knife handle",
+            "Edge of cutting board",
+            "Blurred background (outdoor setting)"
+          ],
+          "color_scheme": "Blue handle + natural wood",
+          "composition": "Crop-focused, emphasizing grip and blade",
+          "products": [
+            "UCO Camp Chef knife"
+          ]
+        }
+      ],
+      "background": {
+        "main_color": "White (clean, minimalist)",
+        "accent_color": "Orange (used for logo, CTA button, and subtle dividers)",
+        "typography": "Dark gray for body text (consistent with navigation)"
+      },
+      "layout_structure": [
+        "Header section (logo + navigation)",
+        "Hero image section (large, immersive)",
+        "Text/bullet point section (minimalist spacing)",
+        "CTA button section (prominent centering)",
+        "Product image carousel (three sequential visuals)"
+      ],
+      "design_tone": "Practical, outdoorsy, and approachable—aligning with outdoor gear aesthetics"
+    }
+  },
+  "metadata": {
+    "provider": "ollama",
+    "model": "qwen3-vl",
+    "usage": {
+      "eval_tokens": 3502,
+      "prompt_tokens": 3119
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "campaign_id": "01K7073G3Q6GGMD612AWZ8FNHK",
+  "image_name": "www.klaviyo.com_campaign_01K7073G3Q6GGMD612AWZ8FNHK_web-view(iPhone 14 Pro Max).png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K7073G3Q6GGMD612AWZ8FNHK_web-view(iPhone 14 Pro Max).png",
+  "analysis": {
+    "email_visual_elements": {
+      "header": {
+        "logo": {
+          "text": "UCO",
+          "color": "orange (vibrant, brand-specific)",
+          "position": "top-center"
+        },
+        "tagline": "Unplug. Connect. Outdoors.",
+        "navigation": {
+          "items": [
+            "CAMPING",
+            "BACKYARD & PATIO",
+            "HIKING",
+            "EMERGENCY PREP"
+          ],
+          "layout": "horizontal bar with subtle divider lines",
+          "color_scheme": "dark gray text on light beige background"
+        }
+      },
+      "hero_image": {
+        "description": "EASY CAMPFIRE STEAK TACOS close-up featuring knife and ingredients",
+        "elements": [
+          "Sliced grilled steak (on wooden board)",
+          "UCO Camp Chef knife (blue handle, visible brand logo)",
+          "White onion (whole)",
+          "Green bell pepper (whole)",
+          "Wooden cutting board (textured background)"
+        ],
+        "color_scheme": "Warm brown (cutting board) + steak (red/brown) + vibrant produce colors",
+        "composition": "Close-up shot of ingredients on cutting board, shallow depth of field",
+        "products": [
+          "UCO Camp Chef knife"
+        ]
+      },
+      "text": {
+        "content": "Every recipe tastes better with the right knife\n\nEvery great meal starts with the right prep—and that's where our new knives come in. The UCO Camp Chef Knife handles the big jobs—slicing steak, chopping peppers, dicing onions—while the Camp Paring Knife shines with fruit, snacks, and all the small-but-mighty cuts. Together, they make outdoor cooking easier, safer, and way more fun.\n\nWhy they're your recipe MVPs:\n• Razor-sharp edges → Quick, precise cuts = less time chopping, more time eating.\n• Safe, grippy handles → Won't slip, even with messy hands.\n• Lightweight + packable → Full-size power in camp-ready designs.\n• Includes a protective sheath → Pack safe and secure.\n• Versatile → Perfect for camp kitchens, backyard BBQs, or your home counter.\n• Holiday-perfect gifts → Snag one (or both) for the foodie friend who lives to cook.\n\nToday is the last day to snag your 15% off our UCO Camp Chef and Paring Knives—use code CAMPKNIFFE for 15% off."
+      },
+      "call_to_action_button": {
+        "text": "SHOP BRAND NEW UCO CAMP CHEF",
+        "color": "Orange background with white text",
+        "position": "Centered below bullet point section",
+        "design": "Rounded corners, bold typography, high contrast"
+      },
+      "product_images": [
+        {
+          "description": "Grilling scene with Flatpack Grill and recipe context",
+          "elements": [
+            "Person (wearing patterned shirt and jeans)",
+            "UCO Flatpack Grill (silver, branded)",
+            "Tacos on grill (sliced)",
+            "Outdoor setting (grass, wooden fence)"
+          ],
+          "color_scheme": "Earthy tones (brown/green) with warm grill colors",
+          "composition": "Medium shot with shallow depth of field",
+          "products": [
+            "UCO Flatpack Grill"
+          ]
+        }
+      ],
+      "layout_description": "Email has a top hero image (knife-focused), followed by promotional text and CTA button, then a second image showing the Flatpack Grill in use for recipe context. All sections emphasize outdoor cooking with brand-specific products."
+    }
+  },
+  "metadata": {
+    "provider": "ollama",
+    "model": "qwen3-vl",
+    "usage": {
+      "eval_tokens": 7159,
+      "prompt_tokens": 3119
+    }
+  }
+}

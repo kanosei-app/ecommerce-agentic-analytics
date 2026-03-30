@@ -1,0 +1,85 @@
+{
+  "campaign_id": "01K7PXRAG8SZWJVQB1WVM4ZV8R",
+  "image_name": "www.klaviyo.com_campaign_01K7PXRAG8SZWJVQB1WVM4ZV8R_web-view(iPhone 14 Pro Max).png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K7PXRAG8SZWJVQB1WVM4ZV8R_web-view(iPhone 14 Pro Max).png",
+  "analysis": {
+    "email_visual_elements": {
+      "header": {
+        "logo": {
+          "text": "UCO",
+          "color": "orange (vibrant, brand-specific)",
+          "position": "top-center",
+          "tagline": "Unplug. Connect. Outdoors."
+        },
+        "navigation": {
+          "items": [
+            "CAMPING",
+            "BACKYARD & PATIO",
+            "HIKING",
+            "EMERGENCY PREP"
+          ],
+          "layout": "horizontal bar",
+          "color_scheme": "dark gray text on white background"
+        }
+      },
+      "hero_image": {
+        "description": "Large image of two people outdoors with overlaid text 'WHAT'S TRENDING AT UCO' and 'our 14 best sellers this month'",
+        "elements": [
+          "Two people sitting outdoors (man in plaid shirt holding red container, woman in striped shirt)",
+          "Outdoor setting (trees, blue sky)",
+          "Overlaid text ('WHAT'S TRENDING AT UCO', 'our 14 best sellers this month')"
+        ],
+        "color_scheme": "Bright outdoor palette (blue sky, green trees, natural lighting)",
+        "composition": "Wide shot with people and text overlay",
+        "products": []
+      },
+      "text": {
+        "content": "It's clear the UCO community is maximizing every minute outdoors this month — and they're loving all things fire. From lighting up the night to cooking under the stars, these are the essentials fueling fall adventures. From dependable fire starters and stormproof matches to long-burn candles and camp-ready cookware, here are the 14 best sellers lighting up carts this month: • USA-Made Beeswax Candles (3-Pack) — clean burn, cozy feel, 100% natural. • Fire Starting Kit — all the sparks you'll ever need. • Paraffin Wax Candles (3-Pack) — long-lasting refills for endless glow. • Titan Stormproof Matches — wind, rain, snow? Still lit. • Long-Burn Matches — that perfect everyday go-to match. • Camp Chef Knife — Perfect for peeling fruit, slicing garlic, or making quick, detailed cuts. • Original Candle Lantern — classic glow that never goes out of style. • Sweetfire Firestarter Tabs — all-natural fire starter tabs light easily and burn strong—even in damp conditions. • Eco Egg Holder — keeps your XL eggs safe from 'omelet accidents.' • Mini Candle Lantern Kit — pocket-sized glow with everything included. • Smokeless Flatpack Grill & Firepit — it's iconic, smokeless, packs down to 2 inches with a 30 second set up. • Stormproof Sweetfire Firestarter — each eco-friendly tinder point burns for up to 7 minutes, even in windy or wet conditions. • Eco Mess Kit — Full mealtime setup in one compact kit — Includes bowl, plate/lid, Spork, and reusable tether."
+      },
+      "call_to_action_button": {
+        "text": "CHECK OUT ALL THE GEAR",
+        "color": "Orange background with white text",
+        "position": "Centered below bullet point section",
+        "design": "Rounded corners, bold typography, high contrast for readability"
+      },
+      "product_images": [
+        {
+          "description": "Close-up of hands using a knife on a blue plate with fruit",
+          "elements": [
+            "Hands holding knife and blue plate",
+            "Blue plate",
+            "Red apple",
+            "Red onion slices",
+            "Knife"
+          ],
+          "color_scheme": "Blue plate with vibrant fruit colors against outdoor backdrop",
+          "composition": "Close-up focus on knife interaction with food",
+          "products": [
+            "Camp Chef Knife"
+          ]
+        }
+      ],
+      "background": {
+        "main_color": "white",
+        "accent_color": "orange",
+        "typography": "dark gray for body text"
+      },
+      "layout_structure": [
+        "Header section (logo + navigation)",
+        "Hero image section (large text over photo)",
+        "Text/bullet point section (list of best sellers)",
+        "CTA button section",
+        "Product image section (knife in use)"
+      ],
+      "design_tone": "Community-focused, practical, and outdoorsy—emphasizing outdoor gear essentials and best seller highlights"
+    }
+  },
+  "metadata": {
+    "provider": "ollama",
+    "model": "qwen3-vl",
+    "usage": {
+      "eval_tokens": 4676,
+      "prompt_tokens": 3119
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "campaign_id": "01K72BTF9R6952VS9BNA02FSDK",
+  "image_name": "www.klaviyo.com_campaign_01K72BTF9R6952VS9BNA02FSDK_web-view(iPhone 14 Pro Max).png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K72BTF9R6952VS9BNA02FSDK_web-view(iPhone 14 Pro Max).png",
+  "analysis": {
+    "email_visual_elements": {
+      "header": {
+        "logo": {
+          "text": "UCO",
+          "color": "orange (vibrant, brand-specific)",
+          "position": "top-center",
+          "tagline": "Unplug. Connect. Outdoors."
+        },
+        "navigation": {
+          "items": [
+            "CAMPING",
+            "BACKYARD & PATIO",
+            "HIKING",
+            "EMERGENCY PREP"
+          ],
+          "layout": "horizontal bar with subtle divider lines",
+          "color_scheme": "dark gray text on light beige background"
+        }
+      },
+      "hero_image": {
+        "description": "Smokeless Flatpack Firepit & Grill with 'LAST CHANCE TO SNAG 20% OFF' text overlay",
+        "elements": [
+          "Smokeless Flatpack Firepit & Grill (metallic, glowing flames)",
+          "Text overlay 'LAST CHANCE TO SNAG 20% OFF'",
+          "Outdoor setting (sand/ground, shallow depth of field)"
+        ],
+        "color_scheme": "Metallic silver with orange accents (flames, text)",
+        "composition": "Medium shot, focus on the grill with shallow depth of field",
+        "products": [
+          "Smokeless Flatpack Firepit & Grill"
+        ]
+      },
+      "text": {
+        "content": "Prime Day’s ending soon — and the buzz around our Smokeless Flatpack Firepit & Grill is heating up. Here’s what real UCO customers are saying:“Set it up in less than a minute. It’s sturdy, smokeless, and packs flat — our go-to for every camping trip.”— Jess M., Bend, OR“Hands down the best grill I’ve ever owned. It cooks evenly, folds away like magic, and doesn’t smoke you out.”— Ethan L., Moab, UT“Perfect for our vanlife setup. We’ve used it in campgrounds, beaches, even tailgates — zero hassle, zero smoke.”— Brooke T., San Diego, CA“Compact, easy to clean, and burns hot! We use it every weekend in the backyard.”— Kara D., Seattle, WA“Love that I can go from grill to firepit mode in seconds. It’s built like a tank.”— Daniel R., Missoula, MTReady to see what all the hype’s about? Get 20% off today only with code PRIMEDAY.WANT TO SEE THE MAGIC BEHIND THIS GRILL? CHECK OUT THIS VIDEO OUR PRODUCT MANAGER SCOTTHOW IT WORKS:The Flatpack Smokeless Firepit & Grill provides a smokeless experience by using double-wall construction to create super-heated air channels that exit at the top of the firebox wall, combusting the smoke more thoroughly than regular fireboxes. This super-heated air provides a more efficient “secondary burn,” resulting in a smokeless experience.SMOKELESS TECHNOLOGY"
+      },
+      "call_to_action_button": {
+        "text": "GET A SMOKELESS FIREPIT GRILL",
+        "color": "Orange background with white text",
+        "position": "Centered below testimonials",
+        "design": "Rounded corners, bold typography, high contrast for readability"
+      },
+      "product_images": [
+        {
+          "description": "Video thumbnail showing person using Smokeless Flatpack Firepit & Grill",
+          "elements": [
+            "Person (wearing patterned shirt + jeans) using grill",
+            "Smokeless Flatpack Firepit & Grill",
+            "Outdoor setting (grass, ground)",
+            "Play button icon"
+          ],
+          "color_scheme": "Natural outdoor palette (earthy tones + metallic grill)",
+          "composition": "Medium shot of person interacting with grill",
+          "products": [
+            "Smokeless Flatpack Firepit & Grill"
+          ]
+        }
+      ],
+      "background": {
+        "main_color": "White (clean, minimalist)",
+        "layout_structure": [
+          "Header section (logo + navigation)",
+          "Hero image section (large, immersive)",
+          "Text/testimonials section (minimalist spacing)",
+          "CTA button section (prominent centering)",
+          "Product image section (video thumbnail)"
+        ],
+        "design_tone": "Practical, outdoor-focused, and promotional—aligning with outdoor gear aesthetics"
+      }
+    }
+  },
+  "metadata": {
+    "provider": "ollama",
+    "model": "qwen3-vl",
+    "usage": {
+      "eval_tokens": 5160,
+      "prompt_tokens": 3119
+    }
+  }
+}

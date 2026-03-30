@@ -1,0 +1,55 @@
+{
+  "campaign_id": "01K4QVNYM1QKSK61X7PXR019DF",
+  "image_name": "www.klaviyo.com_campaign_01K4QVNYM1QKSK61X7PXR019DF_web-view.png",
+  "image_path": "/Users/a0c1fjt/Downloads/klyaviyo/www.klaviyo.com_campaign_01K4QVNYM1QKSK61X7PXR019DF_web-view.png",
+  "analysis": {
+    "email_visual_elements": {
+      "header": {
+        "logo": {
+          "text": "UCO",
+          "color": "orange (vibrant, brand-specific)",
+          "position": "top-center",
+          "tagline": "Unplug. Connect. Outdoors."
+        },
+        "navigation": {
+          "items": [
+            "CAMPING",
+            "BACKYARD & PATIO",
+            "HIKING",
+            "EMERGENCY PREP"
+          ],
+          "layout": "horizontal bar with subtle divider lines",
+          "color_scheme": "dark gray text on light beige background"
+        }
+      },
+      "hero_image": {
+        "description": "Primary action shot of a person chopping vegetables outdoors",
+        "elements": [
+          "Hands of person (wearing patterned shirt + jeans)",
+          "Green cutting board",
+          "Red onion slices",
+          "Tomato (whole)",
+          "Lettuce (bunch)",
+          "Outdoor setting (grass, chair, natural light)"
+        ],
+        "color_scheme": "Natural outdoor palette (earthy tones + vibrant produce colors)",
+        "composition": "Medium shot focused on hands/food, shallow depth of field",
+        "products": [
+          "UCO Camp Chef & Paring Knives"
+        ]
+      },
+      "text": {
+        "content": "The wait is over. The UCO Camp Chef Knife is now available to purchase —finally, a knife built for real meals under the stars. Since you joined our pre-launch waitlist you get a special bonus plus early access to our camp knives. Use code CAMPKNIIFE for 15% off both camp chef and paring knives! Why it belongs in your kit:• Razor-Sharp Edge: Effortlessly slices through steak, veggies, fruit, and more—trip after trip.• Premium Stainless Steel: Built for serious use with excellent edge retention and outdoor durability.• Comfortable, Non-Slip Grip: Balanced, grippy handle stays secure—even when wet or greasy.• Safe & Travel-Ready: Sturdy sheath protects the blade (and your fingers). Dishwasher safe, too.• Packable Performance: Big-knife feel in a camp-ready size. Lightweight, compact, and easy to clean.• Not Just for Camp: Makes quick work of meal prep at home, at camp, or on the trail.• Perfect Gift Under $30: Affordable enough to give. Premium enough to impress.This isn't just another camp knife—it's the one you'll actually love to use.Your outdoor meals just got a serious upgrade."
+      },
+      "call_to_action_button": {
+        "text": "GRAB YOUR NEW CHEF KNIFE",
+        "color": "Orange background with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with with"
+      },
+      "metadata": {
+        "provider": "ollama",
+        "model": "qwen3-vl",
+        "usage": {}
+      }
+    }
+  }
+}

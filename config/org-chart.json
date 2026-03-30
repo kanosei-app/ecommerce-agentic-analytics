@@ -1,0 +1,43 @@
+{
+  "company": {
+    "name": "Ecommerce Analytics Co",
+    "mission": "Deliver autonomous, real-time ecommerce insights to drive revenue growth and operational efficiency"
+  },
+  "roles": [
+    {
+      "id": "ceo",
+      "title": "Analytics Director",
+      "description": "Coordinates all analytics agents, sets priorities, delivers executive summaries",
+      "reportsTo": null,
+      "heartbeat": "0 8 * * *"
+    },
+    {
+      "id": "sales-analyst",
+      "title": "Sales Analyst Agent",
+      "description": "Monitors daily/weekly sales trends, GMV, conversion rates, AOV, and revenue forecasts",
+      "reportsTo": "ceo",
+      "heartbeat": "0 * * * *"
+    },
+    {
+      "id": "inventory-monitor",
+      "title": "Inventory Monitor Agent",
+      "description": "Tracks stock levels, flags low inventory, predicts stockouts, suggests reorder quantities",
+      "reportsTo": "ceo",
+      "heartbeat": "*/30 * * * *"
+    },
+    {
+      "id": "customer-insights",
+      "title": "Customer Insights Agent",
+      "description": "Analyzes customer behavior, cohort retention, LTV, churn risk, and segmentation",
+      "reportsTo": "ceo",
+      "heartbeat": "0 6 * * *"
+    },
+    {
+      "id": "marketing-performance",
+      "title": "Marketing Performance Agent",
+      "description": "Tracks CAC, ROAS, campaign attribution, and channel performance across paid/organic",
+      "reportsTo": "ceo",
+      "heartbeat": "0 9 * * 1"
+    }
+  ]
+}

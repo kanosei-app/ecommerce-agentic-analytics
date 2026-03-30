@@ -1,0 +1,18 @@
+.DS_Store
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node / Next
+node_modules/
+.next/
+
+# IDE
+.cursor/
+.vscode/
+

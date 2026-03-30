@@ -1,0 +1,301 @@
+country,province,city,total_customers,total_number_of_orders,total_amount_spent
+United States,California,Los Angeles,5,6,108.000
+United States,North Carolina,Raleigh,2,3,88.000
+United States,Washington,Gig Harbor,2,3,80.000
+United States,Colorado,Centennial,2,2,53.000
+United States,California,Pasadena,2,2,49.000
+United States,Virginia,Alexandria,2,2,48.000
+United States,Illinois,Aurora,2,2,46.550
+United States,Texas,Amarillo,1,2,45.000
+United States,Arizona,Tucson,1,1,44.000
+United States,New York,New York,2,2,44.000
+United States,Connecticut,Enfield,2,2,42.000
+United States,Florida,Gainesville,2,2,42.000
+United States,Arizona,Scottsdale,2,2,42.000
+United States,Colorado,Westminster,2,2,41.000
+United States,Washington,gig harbor,1,2,41.000
+United States,Illinois,Elmhurst,1,2,39.390
+United States,Texas,Lufkin,2,2,39.000
+United States,Indiana,Indianapolis,2,2,39.000
+United States,Missouri,Kansas City,2,2,39.000
+United States,Massachusetts,Clinton,1,1,39.000
+United States,Illinois,Sycamore,2,2,37.230
+United States,Illinois,Plainfield,1,1,36.480
+United States,Illinois,Hinsdale,1,1,36.480
+United States,Illinois,WHEATON,1,1,36.480
+United States,California,Chico,1,1,36.000
+United States,Ohio,Columbus,1,1,35.000
+United States,Texas,Dallas,2,2,34.000
+United States,New Jersey,Mount Laurel Township,1,1,34.000
+United States,New Jersey,Cresskill,1,2,34.000
+United States,New Jersey,East Newark,1,2,34.000
+United States,Utah,Salt Lake City,1,1,32.000
+United States,New Mexico,Albuquerque,1,1,32.000
+United States,Massachusetts,Grafton,1,1,32.000
+United States,Ohio,West Liberty,1,1,32.000
+Canada,Ontario,Windsor,1,1,28.000
+United States,Massachusetts,West Springfield,1,1,27.000
+United States,Illinois,Naperville,1,1,25.650
+United States,Tennessee,Doyle,1,1,25.000
+United States,Florida,Miami Shores,1,1,25.000
+United States,Maryland,Waldorf,1,1,24.000
+United States,Florida,Homestead,1,1,24.000
+United States,Texas,Cypress,1,1,24.000
+United States,Illinois,Oswego,1,1,23.490
+United States,Illinois,Lebanon,1,1,23.490
+United States,Illinois,Palos Heights,1,1,23.490
+United States,Illinois,Crystal Lake,1,1,23.490
+United States,South Carolina,Johns Island,1,1,23.000
+United States,Illinois,Oak Lawn,1,1,22.400
+United States,Illinois,Elgin,1,1,22.400
+United States,Illinois,Monmouth,1,1,22.400
+United States,New York,Tonawanda,1,1,22.000
+United States,Florida,ORLANDO,1,1,22.000
+United States,California,Hermosa Beach,1,1,22.000
+United States,California,Manhattan beach,1,1,22.000
+United States,Pennsylvania,Cranberry Township,1,1,22.000
+United States,Utah,Saint George,1,1,22.000
+United States,Louisiana,Bossier City,1,1,22.000
+United States,Georgia,Woodstock,1,1,22.000
+United States,Georgia,Smyrna,1,1,22.000
+United States,Maryland,Riva,1,1,22.000
+United States,Pennsylvania,North Versailles,1,1,22.000
+United States,New York,Rye,1,1,22.000
+United States,Massachusetts,Gloucester,1,1,22.000
+United States,Ohio,Brunswick,1,1,22.000
+United States,Florida,Apollo Beach,1,1,22.000
+United States,New York,Astoria,1,1,22.000
+United States,New Jersey,Elizabeth,1,1,22.000
+United States,Maine,Augusta,1,1,22.000
+United States,Texas,Lindale,1,1,22.000
+United States,New Jersey,Atlantic Highlands,1,1,22.000
+United States,New Jersey,Waldwick,1,1,22.000
+United States,Missouri,St. Peters,1,1,22.000
+United States,Hawaii,Kailua,1,1,22.000
+United States,California,Imperial Beach,1,1,22.000
+United States,Washington,Port Orchard,1,1,22.000
+United States,Ohio,Cincinnati,1,1,22.000
+United States,Washington,Vancouver,1,1,22.000
+United States,Texas,Selma,1,1,22.000
+United States,Arkansas,Center Ridge,1,1,22.000
+United States,Florida,SouthWest Ranches,1,1,22.000
+United States,Florida,Jacksonville,1,1,22.000
+United States,Arizona,Gilbert,1,1,22.000
+United States,Maine,bremen,1,1,22.000
+United States,Connecticut,Norwalk,1,1,22.000
+United States,New York,NASSAU,1,1,22.000
+United States,Florida,Fort Lauderdale,1,1,22.000
+United States,North Carolina,Hillsborough,1,1,22.000
+United States,Virginia,Jeffersonton,1,1,22.000
+United States,California,Irvine,1,1,22.000
+United States,District of Columbia,Washington,1,1,22.000
+United States,Florida,Longwood,1,1,22.000
+United States,Nebraska,Newport,1,1,22.000
+United States,Florida,Key Biscayne,1,1,22.000
+United States,Washington,Duvall,1,1,22.000
+United States,New Jersey,Princeton,1,1,22.000
+United States,Texas,Duncanville,1,1,22.000
+United States,Texas,Fort Worth,1,1,22.000
+United States,Massachusetts,Milton,1,1,22.000
+United States,Kansas,Garden City,1,1,22.000
+United States,New Mexico,Santa Fe,1,1,22.000
+United States,Texas,El Paso,1,1,22.000
+United States,New Hampshire,Amherst,1,1,22.000
+United States,Illinois,La Salle,1,1,21.320
+United States,Illinois,"Winnetka, IL",1,1,21.320
+United States,Illinois,Bloomington,1,1,21.320
+United States,Georgia,Blue Ridge,1,1,21.000
+United States,Florida,Orlando,1,1,21.000
+United States,Mississippi,Falkner,1,1,21.000
+United States,Florida,Palmetto Bay,1,1,21.000
+United States,New Jersey,Woodland Park,1,1,21.000
+United States,New Jersey,Tabernacle,1,1,21.000
+United States,Tennessee,Athens,1,1,21.000
+United States,Texas,Dripping Springs,1,1,21.000
+United States,Connecticut,Haddam,1,1,21.000
+United States,California,Westlake Village,1,1,21.000
+United States,Connecticut,Trumbull,1,1,21.000
+United States,North Carolina,kings mountain,1,1,21.000
+United States,Connecticut,Milford,1,1,21.000
+United States,Wisconsin,Middleton,1,1,21.000
+United States,Tennessee,church hill,1,1,21.000
+United States,Tennessee,Chattanooga,1,1,21.000
+United States,Florida,Williston,1,1,21.000
+United States,Wisconsin,Delafield,1,1,21.000
+United States,Iowa,Sioux City,1,1,21.000
+United States,Minnesota,Bemidji,1,1,21.000
+United States,Michigan,Flat Rock,1,1,21.000
+United States,New Jersey,Edison,1,1,21.000
+United States,Georgia,Norcross,1,1,21.000
+United States,Massachusetts,Wellesley,1,1,21.000
+United States,New Hampshire,Bow,1,1,21.000
+United States,Tennessee,Kingston,1,1,21.000
+United States,Florida,Apopka,1,1,21.000
+United States,Illinois,Park Ridge,1,1,20.240
+United States,Illinois,Chicago,1,1,20.240
+United States,Texas,Friendswood,1,1,20.000
+United States,Michigan,Clarkston,1,1,20.000
+United States,Washington,Auburn,1,1,20.000
+United States,Nebraska,Lincoln,1,1,20.000
+United States,Michigan,Davisburg,1,1,20.000
+United States,New York,Miller Place,1,1,20.000
+United States,Oklahoma,Ada,1,1,20.000
+United States,Nevada,Las Vegas,1,1,20.000
+United States,California,Simi Valley,1,1,20.000
+United States,Texas,Austin,1,1,20.000
+United States,Georgia,Cordele,1,1,20.000
+United States,Tennessee,Farragut,1,1,20.000
+United States,California,Marysville,1,1,20.000
+United States,California,Shafter,1,1,20.000
+United States,Oregon,Wilsonville,1,1,20.000
+United States,Utah,North Logan,1,1,20.000
+United States,California,Whittier,1,1,20.000
+United States,Oklahoma,Claremore,1,1,20.000
+United States,Indiana,Saint John,1,1,20.000
+United States,Georgia,Johns Creek,1,1,20.000
+United States,Maryland,Ijamsville,1,1,20.000
+United States,Colorado,Denver,1,1,20.000
+United States,Alabama,Tuscaloosa,1,1,20.000
+United States,Maryland,Baltimore,1,1,20.000
+United States,Oregon,Lake Oswego,1,1,20.000
+United States,Pennsylvania,New Holland,1,1,20.000
+United States,Tennessee,Cookeville,1,1,20.000
+United States,Oklahoma,Edmond,1,1,20.000
+United States,California,Corona,1,1,20.000
+United States,New York,Northport,1,1,20.000
+United States,Texas,Houston,1,1,20.000
+United States,Montana,Missoula,1,1,20.000
+United States,Washington,Lynnwood,1,1,20.000
+United States,Puerto Rico,Utuado,1,1,20.000
+United States,Texas,Prosper,1,1,20.000
+United States,Michigan,Grand Rapids,1,1,20.000
+United States,Ohio,Liberty Twp,1,1,20.000
+United States,Ohio,medway,1,1,20.000
+United States,California,Lake Elsinore,1,1,20.000
+United States,North Carolina,Pittsboro,1,1,20.000
+United States,Texas,EL PASO,1,1,20.000
+United States,Michigan,Lowell,1,1,20.000
+United States,Colorado,Glenwood Springs,1,1,20.000
+United States,California,Woodland,1,1,20.000
+United States,New York,East Hampton,1,1,20.000
+United States,Colorado,Littleton,1,1,20.000
+United States,Louisiana,Slidell,1,1,20.000
+United States,California,Modesto,1,1,20.000
+United States,Florida,Rosemary Beach,1,1,20.000
+United States,Indiana,Madison,1,1,20.000
+United States,Connecticut,Bolton,1,1,20.000
+United States,North Carolina,Taylorsville,1,1,20.000
+United States,Minnesota,Plymouth,1,1,20.000
+United States,Arkansas,North Little Rock,1,1,20.000
+United States,Texas,North Richland Hills,1,1,20.000
+United States,California,Citrus Heights,1,1,20.000
+United States,Texas,Keller,1,1,19.000
+United States,Alabama,Theodore,1,1,19.000
+United States,Florida,Clermont,1,1,19.000
+United States,Ohio,Fairborn,1,1,19.000
+United States,New York,North Salem,1,1,19.000
+United States,Missouri,Springfield,1,1,19.000
+United States,Michigan,Rives Junction,1,1,19.000
+United States,Florida,Crescent City,1,1,19.000
+United States,Georgia,Buford,1,1,19.000
+United States,Tennessee,CORDOVA,1,2,19.000
+United States,Iowa,Des Moines,1,1,19.000
+United States,Pennsylvania,Telford,1,1,19.000
+United States,Oregon,Ontario,1,1,19.000
+United States,Florida,Hialeah,1,1,19.000
+United States,Massachusetts,Concord,1,1,19.000
+United States,West Virginia,Wheeling,1,1,19.000
+United States,Alabama,Valley,1,1,19.000
+United States,Michigan,Howell,1,1,19.000
+United States,Kansas,Olathe,1,1,19.000
+United States,California,Encinitas,1,1,19.000
+United States,Texas,MIDLAND,1,1,19.000
+United States,Iowa,Ankeny,1,1,19.000
+United States,Wisconsin,New Holstein,1,1,19.000
+United States,Alabama,Birmingham,1,1,19.000
+United States,Ohio,Dayton,1,1,19.000
+United States,Texas,Richmond,1,1,19.000
+United States,North Carolina,Mooresville,1,1,19.000
+United States,Utah,Lehi,1,1,19.000
+United States,New York,Baldwinsville,1,1,19.000
+United States,Ohio,Granville,1,1,19.000
+United States,Tennessee,Nashville,1,1,19.000
+United States,New Jersey,Mahwah,1,1,19.000
+United States,Virginia,Ashburn,1,1,19.000
+United States,California,Napa,1,1,19.000
+United States,Illinois,Glen Carbon,1,1,18.070
+United States,Illinois,Pontiac,1,1,18.070
+United States,California,Tustin,1,1,18.000
+United States,New Jersey,Morristown,1,1,18.000
+United States,Florida,Pembroke Pines,1,1,18.000
+United States,Florida,Coral Gables,1,1,18.000
+United States,Indiana,Auburn,1,1,18.000
+United States,Washington,Issaquah,1,1,18.000
+United States,New York,Brooklyn,1,1,18.000
+United States,Colorado,Colorado Springs,1,1,18.000
+United States,Illinois,Geneva,1,1,17.320
+United States,Tennessee,Jackson,1,1,17.000
+United States,Michigan,Ann Arbor,1,1,17.000
+United States,Florida,Oviedo,1,1,17.000
+United States,California,Riverside,1,1,17.000
+United States,New Jersey,Mount Laurel,1,1,17.000
+United States,Arizona,Mesa,1,1,17.000
+United States,Connecticut,Monroe,1,1,17.000
+United States,Arkansas,Maumelle,1,1,17.000
+United States,Georgia,Shiloh,1,1,17.000
+United States,Georgia,Maysville,1,1,17.000
+United States,Nevada,Spring Creek,1,1,17.000
+United States,Florida,BOYNTON BEACH,1,1,17.000
+United States,Alabama,Summerdale,1,1,17.000
+United States,California,Livermore,1,1,17.000
+United States,Connecticut,Danbury,1,1,17.000
+United States,Massachusetts,Attleboro,1,1,17.000
+United States,Florida,Ponte Vedra Beach,1,1,17.000
+United States,California,Alhambra,1,1,17.000
+United States,Alabama,Madison,1,1,17.000
+United States,Rhode Island,Portsmouth,1,1,17.000
+United States,South Carolina,Rock Hill,1,1,17.000
+United States,West Virginia,Friendly,1,1,17.000
+United States,Texas,Missouri City,1,1,17.000
+United States,Washington,North Bend,1,1,17.000
+United States,Virginia,Forest,1,1,17.000
+United States,Indiana,Brownsburg,1,1,17.000
+United States,California,Santa Clara,1,1,17.000
+United States,Massachusetts,Brookline,1,1,17.000
+United States,Florida,Gulf Breeze,1,1,17.000
+United States,California,Ventura,1,1,17.000
+United States,Florida,Miami,1,1,17.000
+United States,Wisconsin,Lake Geneva,1,1,17.000
+United States,California,Benicia,1,1,17.000
+United States,Texas,Humble,1,1,17.000
+United States,New York,East Rockaway,1,2,17.000
+United States,California,San Jose,1,1,17.000
+United States,Washington,Mill Creek,1,1,17.000
+United States,California,Walnut,1,1,17.000
+United States,Pennsylvania,Waynesboro,1,1,17.000
+United States,California,Newport Beach,1,2,17.000
+United States,California,Manhattan Beach,1,1,17.000
+United States,Texas,Pearland,1,1,17.000
+United States,Florida,Plant City,1,1,17.000
+United States,California,Berkeley,1,1,17.000
+United States,Massachusetts,Beverly,1,1,17.000
+United States,Kentucky,Pembroke,1,1,17.000
+United States,Indiana,Carmel,1,1,17.000
+United States,Oregon,Salem,1,1,17.000
+United States,Florida,Cape Coral,1,1,17.000
+United States,Georgia,Alpharetta,1,1,17.000
+United States,New Jersey,Matawan,1,1,17.000
+United States,Virginia,Chesapeake,1,1,17.000
+United States,Washington,La Center,1,1,15.000
+United States,Michigan,Saginaw,1,1,15.000
+United States,Ohio,Hilliard,1,1,15.000
+United States,New Jersey,Whitehouse Station,1,1,15.000
+United States,Pennsylvania,Merion Station,1,1,15.000
+United States,Illinois,Galva,1,1,14.830
+United States,Illinois,Winfield,1,1,14.830
+United States,Illinois,GALESBURG,1,1,14.830
+United States,Washington,Lacey,1,1,14.000
+United States,California,Monrovia,1,1,14.000
+United States,Iowa,Iowa City,1,1,14.000
+United States,Texas,GEORGETOWN,1,1,14.000
+United States,North Carolina,Greensboro,1,1,0.000
